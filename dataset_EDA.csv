@@ -1,0 +1,174 @@
+id_etudiant,nom,sexe,age,filiere,niveau,heures_etude_semaine,taux_presence,nombre_absences,note_python,note_sql,note_statistiques,note_finale,mention,acces_internet,emploi_temps_partiel
+1,Etudiant_1,Feminin,19,Data IA,L3,13,82,7,8,6,10,8,Passable,Oui,Non
+2,Etudiant_2,Homme,19,Data IA,L1,12,91,0,14,13,16,14,Bien,Non,Oui
+3,Etudiant_3,F,23,Intelligence Artificielle,L1,10,97,13,10,10,9,10,Passable,Oui,Non
+4,Etudiant_4,Homme,19,Cyber,L1,16,86,8,8,9,10,9,Passable,Oui,Non
+5,Etudiant_5,Homme,23,Intelligence Artificielle,L3,16,93,6,9,7,8,8,Passable,Non,Oui
+6,Etudiant_6,M,20,Data IA,L2,13,89,11,8,8,8,8,Passable,Oui,Non
+7,Etudiant_7,Feminin,24,Developpement,L1,10,92,7,7,8,8,8,Passable,Non,Oui
+8,Etudiant_8,Feminin,21,Data IA,L1,6,100,10,9,9,7,8,Passable,Oui,Non
+9,Etudiant_9,Femme,24,Cyber,L2,19,79,8,11,10,13,11,Passable,Non,Non
+10,Etudiant_10,Masculin,22,Intelligence Artificielle,L1,9,91,15,5,5,5,5,Passable,Oui,Oui
+11,Etudiant_11,M,24,Cyber,L3,?,87,12,10,12,10,11,Passable,Oui,Oui
+12,Etudiant_12,Feminin,23,Intelligence Artificielle,L3,15,78,9,13,12,14,13,Assez Bien,Oui,Non
+13,Etudiant_13,Masculin,25,IA,L3,8,95,9,12,14,11,12,Assez Bien,Oui,Non
+14,Etudiant_14,M,20,Cybersecurite,L3,5,94,10,9,7,7,8,Passable,Non,Non
+15,Etudiant_15,Femme,19,IA,L3,7,77,15,5,7,5,6,Passable,Oui,Non
+16,Etudiant_16,Masculin,20,Intelligence Artificielle,L3,18,?,6,13,14,13,13,Assez Bien,Non,Non
+17,Etudiant_17,Homme,20,IA,L1,15,75,7,10,8,8,9,Passable,Oui,Oui
+18,Etudiant_18,Homme,19,Intelligence Artificielle,L1,21,82,8,17,16,19,17,Tres Bien,Oui,Non
+19,Etudiant_19,Femme,fi25,Cyber,L2,11,78,3,11,11,12,11,Passable,Non,Non
+20,Etudiant_20,M,24,Data IA,L3,8,76,12,9,7,8,8,Passable,Oui,Oui
+21,Etudiant_21,Masculin,22,IA,L2,10,83,14,8,6,9,8,Passable,Oui,Oui
+22,Etudiant_22,Feminin,23,Data IA,L1,12,80,13,13,14,12,13,Assez Bien,Non,Oui
+23,Etudiant_23,Femme,22,Data IA,L2,13,100,14,10,11,12,11,Passable,Non,Oui
+24,Etudiant_24,Femme,21,IA,L1,22,76,10,11,9,13,11,Passable,Non,Oui
+25,Etudiant_25,Homme,23,Data IA,L1,7,94,2,6,7,5,6,Passable,Oui,Oui
+26,Etudiant_26,Masculin,19,Cyber,L3,?,85,8,13,13,12,13,Assez Bien,Non,Non
+27,Etudiant_27,Femme,24,Developpement,L2,19,85,2,9,10,11,10,Passable,Oui,Oui
+28,Etudiant_28,Masculin,20,Cybersecurite,L2,9,86,2,7,7,7,7,Passable,Oui,Non
+29,Etudiant_29,M,23,Developpement,L2,21,75,9,11,10,11,11,Passable,Oui,Oui
+30,Etudiant_30,Feminin,23,IA,L2,14,94,6,12,11,12,12,Assez Bien,Non,Non
+31,Etudiant_31,M,19,Data IA,L3,18,83,1,9,9,8,9,Passable,Non,Oui
+32,Etudiant_32,Feminin,22,Cybersecurite,L3,18,92,0,10,8,9,9,Passable,Oui,Non
+33,Etudiant_33,Masculin,23,IA,L2,9,76,9,9,7,9,8,Passable,Oui,Oui
+34,Etudiant_34,Feminin,19,Intelligence Artificielle,L3,18,94,4,12,11,11,11,Passable,Non,Oui
+35,Etudiant_35,Femme,24,Intelligence Artificielle,L2,12,83,5,7,8,5,7,Passable,Non,Oui
+36,Etudiant_36,Femme,25,Cyber,L2,14,100,7,10,8,9,9,Passable,Non,Non
+37,Etudiant_37,H,25,Data IA,L2,16,95,12,16,16,14,15,Bien,Oui,Non
+38,Etudiant_38,Femme,23,Intelligence Artificielle,L1,8,94,13,9,9,10,9,Passable,Oui,Non
+39,Etudiant_39,Masculin,20,Intelligence Artificielle,L1,18,75,6,14,15,12,14,Bien,Non,Non
+40,Etudiant_40,Feminin,25,Data IA,L3,14,91,9,13,13,14,13,Assez Bien,Non,Oui
+41,Etudiant_41,Femme,22,Developpement,L2,10,94,9,11,13,9,11,Passable,Non,Non
+42,Etudiant_42,Femme,22,Cybersecurite,L3,15,89,14,14,13,16,14,Bien,Non,Oui
+43,Etudiant_43,Feminin,19,Intelligence Artificielle,L3,15,77,7,11,10,10,10,Passable,Oui,Oui
+44,Etudiant_44,Homme,20,Cyber,L3,7,89,13,6,7,7,7,Passable,Non,Oui
+45,Etudiant_45,Femme,24,Developpement,L1,8,99,13,7,6,9,7,Passable,Non,Oui
+46,Etudiant_46,Masculin,20,Data IA,L2,9,100,14,12,14,14,13,Assez Bien,Non,Non
+47,Etudiant_47,Masculin,25,Developpement,L3,18,92,14,11,12,12,12,Assez Bien,Non,Oui
+48,Etudiant_48,M,24,Intelligence Artificielle,L3,20,95,7,14,15,12,14,Bien,Non,Oui
+49,Etudiant_49,H,21,Intelligence Artificielle,L3,?,79,4,6,7,5,6,Passable,Oui,Oui
+50,Etudiant_50,F,22,Intelligence Artificielle,L3,19,88,1,12,13,13,13,Assez Bien,Oui,Non
+51,Etudiant_51,F,19,Intelligence Artificielle,L2,17,88,7,15,14,15,15,Bien,Non,Non
+52,Etudiant_52,Homme,22,Intelligence Artificielle,L3,17,98,5,15,14,17,15,Bien,Oui,Non
+53,Etudiant_53,Masculin,23,Developpement,L1,7,95,13,5,6,5,5,Passable,Oui,Non
+54,Etudiant_54,F,21,IA,L2,15,85,12,11,12,11,11,Passable,Oui,Non
+55,Etudiant_55,Homme,24,Cybersecurite,L1,16,82,2,8,6,7,7,Passable,Oui,Oui
+56,Etudiant_56,Masculin,20,IA,L1,20,?,3,13,14,13,13,Assez Bien,Non,Oui
+57,Etudiant_57,Masculin,23,Developpement,L3,8,99,5,8,6,10,8,Passable,Oui,Non
+58,Etudiant_58,Masculin,24,Cyber,L2,11,77,7,6,6,8,7,Passable,Oui,Oui
+59,Etudiant_59,H,23,Cyber,L3,16,77,10,8,9,9,9,Passable,Oui,Non
+60,Etudiant_60,H,24,Cyber,L3,9,88,5,12,12,14,13,Assez Bien,Non,Non
+61,Etudiant_61,F,25,Developpement,L3,13,85,7,7,7,8,7,Passable,Oui,Non
+62,Etudiant_62,Masculin,23,Developpement,L2,15,75,15,12,11,13,12,Assez Bien,Oui,Non
+63,Etudiant_63,M,21,Intelligence Artificielle,L2,13,92,0,14,13,12,13,Assez Bien,Oui,Non
+64,Etudiant_64,F,23,IA,L3,20,95,15,17,15,15,16,Tres Bien,Non,Oui
+65,Etudiant_65,F,58,IA,L2,16,90,11,14,16,14,15,Bien,Non,Non
+66,Etudiant_66,H,21,Intelligence Artificielle,L1,95,98,6,9,7,11,9,Passable,Oui,Oui
+67,Etudiant_67,Femme,24,Cyber,L2,21,94,9,11,10,11,11,Passable,Oui,Non
+68,Etudiant_68,Femme,21,Data IA,L3,22,79,8,11,9,13,11,Passable,Non,Oui
+69,Etudiant_69,Feminin,25,Cyber,L1,5,93,9,9,10,10,10,Passable,Non,Oui
+70,Etudiant_70,Homme,21,Cyber,L1,7,87,15,5,7,5,6,Passable,Oui,Oui
+71,Etudiant_71,M,23,Intelligence Artificielle,L1,12,78,13,9,11,10,10,Passable,Non,Non
+72,Etudiant_72,H,25,Cybersecurite,L2,14,93,1,8,7,7,7,Passable,Non,Oui
+73,Etudiant_73,Femme,20,IA,L3,7,80,0,9,10,11,10,Passable,Non,Non
+74,Etudiant_74,Homme,20,Intelligence Artificielle,L3,14,97,14,8,7,8,8,Passable,Oui,Non
+75,Etudiant_75,Homme,23,IA,L3,9,83,4,5,5,5,5,Passable,Non,Non
+76,Etudiant_76,F,19,Cyber,L3,14,97,12,11,13,13,12,Assez Bien,Non,Non
+77,Etudiant_77,Homme,23,Data IA,L2,15,94,8,7,5,6,6,Passable,Oui,Non
+78,Etudiant_78,Masculin,19,IA,L2,?,95,14,14,13,16,14,Bien,Non,Non
+79,Etudiant_79,Homme,22,Intelligence Artificielle,L2,15,85,3,9,9,10,9,Passable,Non,Non
+80,Etudiant_80,Feminin,22,Cybersecurite,L1,19,77,10,13,13,11,12,Assez Bien,Non,Oui
+81,Etudiant_81,Feminin,25,Cybersecurite,L2,18,100,25,17,17,19,18,Tres Bien,Non,Non
+82,Etudiant_82,M,19,IA,L2,22,79,9,18,19,16,18,Tres Bien,Oui,Oui
+83,Etudiant_83,Feminin,20,Intelligence Artificielle,L3,5,92,13,5,5,5,5,Passable,Non,Oui
+84,Etudiant_84,Feminin,25,IA,L2,14,91,8,13,14,14,14,Bien,Oui,Non
+85,Etudiant_85,Masculin,20,Cyber,L1,21,98,4,11,11,12,11,Passable,Non,Non
+86,Etudiant_86,M,19,Intelligence Artificielle,L3,14,93,15,9,10,11,10,Passable,Non,Non
+87,Etudiant_87,H,23,Cybersecurite,L2,19,85,6,12,14,13,13,Assez Bien,Oui,Non
+88,Etudiant_88,Homme,21,Developpement,L2,17,87,4,15,13,14,14,Bien,Non,Oui
+89,Etudiant_89,M,25,Cyber,L1,21,89,0,12,13,11,12,Assez Bien,Oui,Non
+90,Etudiant_90,M,21,Intelligence Artificielle,L3,17,95,2,13,15,14,14,Bien,Non,Non
+91,Etudiant_91,M,23,Data IA,L3,7,?,9,6,5,7,6,Passable,Oui,Oui
+92,Etudiant_92,F,20,Developpement,L2,5,76,10,5,5,5,5,Passable,Non,Non
+93,Etudiant_93,Femme,20,Cybersecurite,L2,10,80,5,6,8,7,7,Passable,Oui,Non
+94,Etudiant_94,Masculin,20,IA,L2,13,89,8,6,7,6,6,Passable,Oui,Oui
+95,Etudiant_95,F,21,Cybersecurite,L2,18,97,8,16,16,15,16,Tres Bien,Non,Non
+96,Etudiant_96,Homme,20,Cyber,L3,16,93,9,12,10,13,12,Assez Bien,Non,Oui
+97,Etudiant_97,Masculin,25,Developpement,L3,6,94,15,7,6,9,7,Passable,Non,Oui
+98,Etudiant_98,Feminin,20,Cybersecurite,L2,9,95,3,5,5,6,5,Passable,Oui,Non
+99,Etudiant_99,Feminin,20,Data IA,L2,15,98,13,9,8,8,8,Passable,Non,Non
+100,Etudiant_100,M,20,Intelligence Artificielle,L2,14,98,10,8,9,6,8,Passable,Oui,Oui
+101,Etudiant_101,M,61,Developpement,L3,17,100,11,9,10,7,9,Passable,Non,Oui
+102,Etudiant_102,F,21,Developpement,L3,90,93,12,11,9,10,10,Passable,Non,Oui
+103,Etudiant_103,Masculin,23,Intelligence Artificielle,L3,12,95,2,13,13,14,13,Assez Bien,Oui,Oui
+104,Etudiant_104,Homme,19,Intelligence Artificielle,L2,8,78,7,12,11,13,12,Assez Bien,Non,Non
+105,Etudiant_105,Feminin,24,Developpement,L3,18,93,4,15,13,16,15,Bien,Non,Non
+106,Etudiant_106,Homme,24,Intelligence Artificielle,L1,19,89,7,14,12,14,13,Assez Bien,Non,Oui
+107,Etudiant_107,F,21,IA,L1,19,77,6,9,7,9,8,Passable,Oui,Oui
+108,Etudiant_108,M,23,IA,L1,22,81,6,14,14,13,14,Bien,Oui,Non
+109,Etudiant_109,M,20,IA,L3,13,100,5,7,5,6,6,Passable,Oui,Non
+110,Etudiant_110,M,25,IA,L3,15,75,5,11,9,10,10,Passable,Non,Oui
+111,Etudiant_111,Feminin,19,Cyber,L2,16,91,3,15,17,14,15,Bien,Oui,Non
+112,Etudiant_112,F,24,Data IA,L1,20,87,13,11,12,12,12,Assez Bien,Oui,Oui
+113,Etudiant_113,H,23,IA,L1,9,83,10,10,12,12,11,Passable,Non,Non
+114,Etudiant_114,Masculin,23,Cyber,L1,8,95,6,10,11,9,10,Passable,Non,Non
+115,Etudiant_115,M,22,Cyber,L2,8,85,13,9,9,9,9,Passable,Oui,Non
+116,Etudiant_116,Homme,19,Data IA,L1,18,78,11,11,13,9,11,Passable,Non,Oui
+117,Etudiant_117,F,21,Developpement,L2,6,84,9,8,6,10,8,Passable,Oui,Oui
+118,Etudiant_118,Feminin,22,IA,L1,16,92,11,9,9,11,10,Passable,Oui,Non
+119,Etudiant_119,M,23,Cybersecurite,L3,22,75,8,11,10,11,11,Passable,Non,Non
+120,Etudiant_120,H,19,IA,L1,17,77,4,8,6,10,8,Passable,Oui,Non
+121,Etudiant_121,F,22,Intelligence Artificielle,L1,?,84,10,9,7,8,8,Passable,Oui,Oui
+122,Etudiant_122,Feminin,19,Intelligence Artificielle,L2,18,90,14,15,15,14,15,Bien,Oui,Non
+123,Etudiant_123,F,19,Intelligence Artificielle,L3,20,91,9,10,9,11,10,Passable,Oui,Oui
+124,Etudiant_124,Femme,21,IA,L1,13,84,10,7,5,8,7,Passable,Non,Oui
+125,Etudiant_125,Femme,22,Cybersecurite,L3,12,91,11,7,8,5,7,Passable,Non,Oui
+126,Etudiant_126,F,19,Intelligence Artificielle,L3,18,93,12,15,15,13,14,Bien,Non,Oui
+127,Etudiant_127,H,20,Cybersecurite,L2,16,77,13,9,8,10,9,Passable,Non,Oui
+128,Etudiant_128,F,25,Intelligence Artificielle,L3,15,82,10,9,7,11,9,Passable,Oui,Oui
+129,Etudiant_129,M,21,Intelligence Artificielle,L3,9,82,3,6,6,5,6,Passable,Oui,Oui
+130,Etudiant_130,M,25,Developpement,L1,10,99,15,12,14,14,13,Assez Bien,Non,Non
+131,Etudiant_131,M,24,Intelligence Artificielle,L1,19,?,15,16,16,16,16,Tres Bien,Oui,Non
+132,Etudiant_132,Masculin,19,Intelligence Artificielle,L2,19,76,1,14,14,12,13,Assez Bien,Oui,Non
+133,Etudiant_133,F,23,Cybersecurite,L3,6,89,6,8,10,9,9,Passable,Oui,Oui
+134,Etudiant_134,F,19,Intelligence Artificielle,L3,7,91,5,5,5,6,5,Passable,Non,Oui
+135,Etudiant_135,H,21,Intelligence Artificielle,L2,18,99,10,9,9,7,8,Passable,Non,Oui
+136,Etudiant_136,Masculin,24,Cyber,L2,13,98,4,11,9,13,11,Passable,Oui,Non
+137,Etudiant_137,H,24,Developpement,L3,17,79,2,12,14,13,13,Assez Bien,Non,Oui
+138,Etudiant_138,Feminin,24,Developpement,L3,21,77,13,18,18,16,17,Tres Bien,Non,Non
+139,Etudiant_139,Femme,20,Intelligence Artificielle,L2,11,82,4,7,5,7,6,Passable,Oui,Oui
+140,Etudiant_140,Feminin,21,Cybersecurite,L1,17,79,5,10,12,9,10,Passable,Non,Oui
+141,Etudiant_141,F,21,Developpement,L3,12,89,9,13,12,15,13,Assez Bien,Oui,Non
+142,Etudiant_142,M,25,Cyber,L1,16,96,14,15,15,16,15,Bien,Non,Oui
+143,Etudiant_143,M,20,Cybersecurite,L1,13,76,15,11,13,9,11,Passable,Oui,Non
+144,Etudiant_144,Homme,25,IA,L2,19,91,4,15,13,14,14,Bien,Non,Non
+145,Etudiant_145,Homme,22,Data IA,L2,21,86,7,16,14,16,15,Bien,Oui,Oui
+146,Etudiant_146,H,19,Developpement,L3,15,100,4,9,7,9,8,Passable,Non,Oui
+147,Etudiant_147,M,24,Cyber,L2,5,77,0,6,5,5,5,Passable,Non,Oui
+148,Etudiant_148,M,21,IA,L2,8,76,7,10,12,11,11,Passable,Oui,Oui
+149,Etudiant_149,M,22,Cybersecurite,L3,5,95,7,5,5,6,5,Passable,Oui,Non
+150,Etudiant_150,Femme,23,Cyber,L1,7,91,11,5,7,7,6,Passable,Oui,Non
+151,Etudiant_151,M,22,Data IA,L3,?,86,8,8,8,6,7,Passable,Non,Oui
+152,Etudiant_152,Feminin,24,Developpement,L1,15,79,1,12,14,12,13,Assez Bien,Oui,Non
+153,Etudiant_153,Feminin,22,Developpement,L1,9,77,14,5,5,5,5,Passable,Oui,Oui
+154,Etudiant_154,Homme,21,Intelligence Artificielle,L3,17,92,15,12,10,11,11,Passable,Non,Non
+155,Etudiant_155,M,25,Data IA,L3,15,83,3,12,13,13,13,Assez Bien,Non,Non
+156,Etudiant_156,H,20,Cyber,L3,20,86,8,11,12,9,11,Passable,Non,Oui
+157,Etudiant_157,Masculin,21,Intelligence Artificielle,L1,7,85,9,7,8,9,8,Passable,Non,Oui
+158,Etudiant_158,Feminin,22,Intelligence Artificielle,L2,6,98,11,9,9,7,8,Passable,Oui,Non
+159,Etudiant_159,H,23,Developpement,L3,10,75,4,12,10,11,11,Passable,Oui,Oui
+160,Etudiant_160,M,24,Intelligence Artificielle,L2,17,93,1,10,11,10,10,Passable,Non,Non
+161,Etudiant_161,M,19,Cybersecurite,L1,21,86,12,15,15,14,15,Bien,Oui,Oui
+162,Etudiant_162,Feminin,20,Cyber,L3,17,92,3,12,12,13,12,Assez Bien,Oui,Non
+163,Etudiant_163,Feminin,22,IA,L1,9,77,14,6,7,5,6,Passable,Non,Non
+164,Etudiant_164,Feminin,19,Cybersecurite,L3,14,84,5,9,9,11,10,Passable,Oui,Oui
+165,Etudiant_165,Femme,25,IA,L1,20,75,11,18,20,18,19,Tres Bien,Non,Oui
+166,Etudiant_166,Masculin,19,Data IA,L2,17,97,15,16,17,17,17,Tres Bien,Oui,Oui
+167,Etudiant_167,H,24,Data IA,L2,19,96,11,11,13,13,12,Assez Bien,Oui,Oui
+168,Etudiant_168,F,23,Data IA,L1,21,79,9,12,11,12,12,Assez Bien,Oui,Non
+169,Etudiant_169,Masculin,21,Data IA,L2,11,95,8,7,7,9,8,Passable,Oui,Oui
+170,Etudiant_170,Masculin,23,IA,L1,15,93,1,7,5,5,6,Passable,Non,Oui
+171,Etudiant_21,Masculin,22,IA,L2,10,83,14,8,6,9,8,Passable,Oui,Oui
+172,Etudiant_41,Femme,22,Developpement,L2,10,94,9,11,13,9,11,Passable,Non,Non
+173,Etudiant_61,F,25,Developpement,L3,13,85,7,7,7,8,7,Passable,Oui,Non
